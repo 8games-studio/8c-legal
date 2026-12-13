@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index,follow">
+<title>三国志縁戯 張飛の絆｜Blind Lovers 利用規約</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Zen+Kaku+Gothic+New:wght@500;700&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* Layout: 読みやすさ優先の一段組み。左に固定の目次（広い画面のみ）、本文は 38em。8consulting 共通（templates/legal） */
+:root {
+  color-scheme: light;
+  --bg: #f7f8f6;
+  --paper: #ffffff;
+  --ink: #1d2320;
+  --muted: #5d6762;
+  --rule: #d9dfdb;
+  --accent: #1f6f5c;       /* 8consulting の墨緑 */
+  --note-bg: #eef4f1;
+  --font-display: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --font-body: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121614; --paper: #1a201d; --ink: #e6ebe8; --muted: #a1aca6; --rule: #2e3833;
+    --accent: #6cc3a8; --note-bg: #1f2925; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121614; --paper: #1a201d; --ink: #e6ebe8; --muted: #a1aca6; --rule: #2e3833;
+  --accent: #6cc3a8; --note-bg: #1f2925; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg); color: var(--ink); font-family: var(--font-body);
+  font-size: 16px; line-height: 1.85; -webkit-text-size-adjust: 100%;
+}
+.wrap {
+  max-width: 64rem; margin: 0 auto;
+  padding-block: 1.5rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+header.doc {
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 8px;
+  padding: 1.5rem clamp(1rem, 4vw, 2.5rem);
+}
+.brand { font-family: var(--font-display); font-size: .85rem; letter-spacing: .12em; color: var(--accent); font-weight: 700; }
+h1 { font-family: var(--font-display); font-size: clamp(1.5rem, 4.5vw, 2.1rem); line-height: 1.35; margin: .3rem 0 .8rem; text-wrap: balance; }
+.meta { display: grid; grid-template-columns: max-content 1fr; gap: .2rem 1rem; font-size: .92rem; margin: 0; }
+.meta dt { color: var(--muted); }
+.meta dd { margin: 0; min-width: 0; }
+.langs { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: 1rem; padding: 0; list-style: none; }
+.langs a {
+  display: inline-block; font-size: .82rem; padding: .15rem .6rem; border: 1px solid var(--rule);
+  border-radius: 999px; color: var(--muted); text-decoration: none;
+}
+.langs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.langs a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.layout { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-top: 1.5rem; }
+@media (min-width: 900px) { .layout { grid-template-columns: 14rem minmax(0, 1fr); } }
+nav.toc { font-size: .88rem; }
+@media (min-width: 900px) { nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 1rem); align-self: start; } }
+nav.toc ol { margin: 0; padding-left: 1.4em; display: grid; gap: .15rem; }
+nav.toc a { color: var(--muted); text-decoration: none; }
+nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); text-decoration: underline; }
+.toc-title { font-family: var(--font-display); font-weight: 700; margin: 0 0 .4rem; color: var(--ink); }
+main.doc {
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 8px;
+  padding: 1.5rem clamp(1rem, 4vw, 2.5rem); min-width: 0;
+}
+main.doc section { max-width: 38em; }
+main.doc section + section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+h2 { font-family: var(--font-display); font-size: 1.2rem; line-height: 1.5; margin: 0 0 .6rem; text-wrap: balance; }
+h2 .no { color: var(--accent); margin-right: .4em; font-variant-numeric: tabular-nums; }
+p { margin: 0 0 .8rem; }
+ul.plain { margin: 0 0 .8rem; padding-left: 1.2em; }
+.table-wrap { overflow-x: auto; margin: .6rem 0 1rem; }
+table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .9rem; line-height: 1.6; }
+th, td { border-bottom: 1px solid var(--rule); padding: .5rem .6rem; text-align: left; vertical-align: top; }
+th { color: var(--muted); font-weight: 700; font-size: .82rem; letter-spacing: .04em; }
+.contact { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; background: var(--note-bg); border-radius: 6px; padding: .7rem 1rem; }
+.contact code { font-family: var(--font-mono); font-size: .95rem; user-select: all; }
+.contact button {
+  font: inherit; font-size: .85rem; border: 1px solid var(--rule); background: var(--paper); color: var(--ink);
+  border-radius: 4px; padding: .1rem .7rem; cursor: pointer;
+}
+.contact button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.history { font-size: .88rem; color: var(--muted); }
+footer.doc { margin-top: 1.5rem; font-size: .82rem; color: var(--muted); text-align: right; }
+a { color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="doc">
+    <div class="brand">8CONSULTING</div>
+    <h1>三国志縁戯 張飛の絆｜Blind Lovers 利用規約</h1>
+    <dl class="meta">
+      <dt>運営者</dt><dd>8consulting株式会社</dd>
+      <dt>施行日</dt><dd>2026年12月13日</dd>
+      <dt>最終改定</dt><dd>2026年12月13日（版 1.0）</dd>
+    </dl>
+    <ul class="langs" aria-label="表示言語">
+
+      <li><a href="../../ja/terms/" aria-current="page" lang="ja">日本語</a></li>
+
+    </ul>
+  </header>
+
+  <div class="layout" id="top">
+    <nav class="toc" aria-label="目次">
+      <p class="toc-title">目次</p>
+      <ol>
+        <li><a href="#s1">適用</a></li>
+        <li><a href="#s2">定義</a></li>
+        <li><a href="#s3">利用の条件</a></li>
+        <li><a href="#s4">アカウントとデータ</a></li>
+        <li><a href="#s5">有料サービス</a></li>
+        <li><a href="#s6">ゲーム内の報酬・ポイント</a></li>
+        <li><a href="#s7">広告</a></li>
+        <li><a href="#s8">禁止事項</a></li>
+        <li><a href="#s9">知的財産</a></li>
+        <li><a href="#s10">サービスの変更・終了</a></li>
+        <li><a href="#s11">免責と責任の制限</a></li>
+        <li><a href="#s12">規約の変更</a></li>
+        <li><a href="#s13">準拠法と管轄</a></li>
+        <li><a href="#s14">お問い合わせ</a></li>
+      </ol>
+    </nav>
+
+    <main class="doc">
+      <section id="s1">
+        <h2><span class="no">1</span>適用</h2>
+        <p>この利用規約（以下「本規約」）は、8consulting株式会社（以下「当社」）が提供するアプリ「三国志縁戯 張飛の絆｜Blind Lovers」（以下「本アプリ」）と、本アプリの中で提供するサービス（以下あわせて「本サービス」）を利用するときの条件を定めます。本アプリを利用する方（以下「お客様」）は、本規約に同意したうえでご利用ください。</p>
+        <p>情報の取り扱いは、<a href="../">プライバシーポリシー</a>で説明しています。</p>
+        <p>App Store から入手した本アプリの使用許諾には、Apple の<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">標準使用許諾契約（Licensed Application End User License Agreement）</a>も適用されます。ストアでの購入とお支払いには、各ストアの規約が適用されます。</p>
+      </section>
+
+      <section id="s2">
+        <h2><span class="no">2</span>定義</h2>
+        <ul class="plain">
+          <li>「ストア」：App Store（Apple）と Google Play（Google）</li>
+          <li>「記録」：ゲームの進行、図鑑、設定など、お使いの端末に保存される本アプリのデータ</li>
+
+          <li>「有料サービス」：本アプリの中で、ストアの決済で購入する商品</li>
+
+
+          <li>「定期購入」：有料サービスのうち、購入画面に表示する期間ごとに自動で更新され、更新のたびに代金が請求されるもの</li>
+
+
+          <li>「アイテム等」：本アプリの中で受け取り、使うアイテムやポイント（「知略」「武」などのアイテムと、プレイで受け取るポイント）</li>
+
+        </ul>
+      </section>
+
+      <section id="s3">
+        <h2><span class="no">3</span>利用の条件</h2>
+        <p>本アプリは16歳以上の方を対象としています。</p>
+
+        <p>未成年の方（日本では18歳未満）は、有料サービスを購入する前に、保護者（親権者などの法定代理人）の同意を得てください。保護者の同意を得ずに購入した場合、法律により購入を取り消せることがあります。その場合は、ストアの窓口と 14 のお問い合わせ先にご相談ください。</p>
+
+        <p>本アプリの利用に必要な端末と通信の費用は、お客様の負担です。ストアや端末・通信サービスの規約にも従ってご利用ください。</p>
+      </section>
+
+      <section id="s4">
+        <h2><span class="no">4</span>アカウントとデータ</h2>
+        <p>本アプリには会員登録やログイン（アカウント）はありません。記録はお使いの端末の中だけに保存し、当社のサーバーには保存しません。</p>
+        <p>アプリを削除したとき、機種を変更したとき、端末が壊れたり失われたりしたときは、記録は引き継がれず、当社も元に戻すことができません。端末のバックアップから記録が戻るかどうかは、OS の仕組みによります。有料サービスの購入の復元については 5 をご覧ください。</p>
+        <p>本アプリの不具合で記録が損なわれたときは、14 のお問い合わせ先にご連絡ください。確認できた範囲で対応します。</p>
+      </section>
+
+      <section id="s5">
+        <h2><span class="no">5</span>有料サービス</h2>
+
+        <p>有料サービスは、ストアの決済で購入します。価格は購入画面に表示します。代金の支払方法と請求の時期は、各ストアの定めによります。当社がカード番号などの支払いの情報を受け取ることはありません。</p>
+        <p>商品は、ストアで購入が完了し、本アプリが購入を確認した時点でお渡しします。通信の状態などで確認が遅れた場合は、次に本アプリを開いたときなどにお渡しします。</p>
+        <p>購入の確定後に、お客様のご都合で取り消すことはできません。返金は、各ストアの規定と手続きによります（<a href="https://support.apple.com/ja-jp/118223" rel="noopener">App Store</a> ・ <a href="https://support.google.com/googleplay/answer/2479637?hl=ja" rel="noopener">Google Play</a>）。法律により認められる取り消し（3 の未成年の方による取り消しなど）は、この限りではありません。</p>
+
+        <p>定期購入は、購入画面に表示する期間ごとに自動で更新され、更新のたびにストアから代金が請求されます。定期購入の内容は、購入画面とストアの商品説明に表示します。</p>
+        <p>自動更新を止める（解約する）ときは、次の更新日より前に、ストアで手続きしてください。App Store は端末の「設定」でお客様の名前から「サブスクリプション」、Google Play は Play ストアの「定期購入」の画面から手続きできます。アプリを削除しても解約にはなりません。</p>
+        <p>解約しても、支払い済みの期間の終わりまでは定期購入の特典を利用できます。期間の途中で解約したときの返金は、各ストアの規定によります。</p>
+        <p>当社は、定期購入の内容や価格を変えることがあります。価格を上げるときは、ストアの定める手続き（お客様へのお知らせや同意の確認）に従います。</p>
+
+        <ul class="plain">
+
+          <li>定期購入は、同じストアのアカウントでサインインした端末で、本アプリの「購入を復元」から利用を再開できます。</li>
+
+
+
+          <li>使うとなくなる商品（消耗型の商品）と、その商品で受け取ったアイテム等は、購入の復元の対象ではありません。</li>
+
+        </ul>
+
+
+      </section>
+
+      <section id="s6">
+        <h2><span class="no">6</span>ゲーム内の報酬・ポイント</h2>
+
+        <ul class="plain">
+          <li>アイテム等は、本アプリの中で使うためのもので、お金ではありません。現金や他のポイント・商品と交換すること、払い戻すことはできません（法令により払い戻しが必要な場合を除きます）。</li>
+          <li>アイテム等を他の人に譲ったり、売ったり、貸したりすることはできません。</li>
+          <li>アイテム等に有効期限はありません。ただし、記録が失われたとき（4）と、本サービスを終了したとき（10）は使えなくなります。</li>
+          <li>本アプリの不具合でアイテム等が正しく付与・消費されなかったときは、14 のお問い合わせ先にご連絡ください。確認できた範囲で対応します。</li>
+        </ul>
+
+
+      </section>
+
+      <section id="s7">
+        <h2><span class="no">7</span>広告</h2>
+
+        <p>本アプリには、広告配信事業者が配信する広告を表示します。広告の内容は、当社が作ったり勧めたりするものではありません。広告から開いた先での商品やサービスの取引は、お客様とその提供者との間のものです。</p>
+
+        <p>動画広告を最後まで見ると、報酬を受け取れることがあります。報酬は、広告配信事業者から見終わったことの通知を受けたときにお渡しします。広告の在庫や通信の状態によって動画を表示できないことがあり、1日に見られる回数には上限があります。</p>
+
+        <p>定期購入の期間中は、全面広告を表示しません。動画広告で受け取れる報酬は、広告を見ずに受け取れます。広告で扱う情報と同意の変更方法は、<a href="../">プライバシーポリシー</a>の 5 をご覧ください。</p>
+
+
+      </section>
+
+      <section id="s8">
+        <h2><span class="no">8</span>禁止事項</h2>
+        <p>本サービスの利用にあたり、次のことをしないでください。</p>
+        <ul class="plain">
+          <li>法令や公序良俗に反すること</li>
+          <li>本アプリを改造・解析すること、不正なツールなどで記録を書き換えること</li>
+
+          <li>他人の支払い手段を使うなど不正な方法で購入すること、返金の仕組みを不正に使うこと</li>
+
+          <li>記録やアイテム等を売買すること</li>
+          <li>本アプリの絵・物語・音楽などを、9 で認める範囲を超えて複製・配布・公開すること</li>
+          <li>当社や第三者の権利・名誉・信用を傷つけること</li>
+          <li>本サービスの運営を妨げること</li>
+        </ul>
+        <p>禁止事項に当たる行為があったときは、当社は、その行為をやめるよう求めるほか、必要な範囲で、お問い合わせへの対応など本サービスの一部の提供をお断りすることがあります。</p>
+      </section>
+
+      <section id="s9">
+        <h2><span class="no">9</span>知的財産</h2>
+        <p>本アプリの絵・物語・音楽・プログラムなどの権利は、当社または正当な権利を持つ方にあります。お客様は、本規約に従い、個人で楽しむ範囲で本アプリを利用できます。</p>
+        <p>本アプリの画面の写真や短い動画を、営利を目的とせず、SNS などで本アプリを紹介するために共有することはできます。ただし、物語の全文や多くの絵をまとめて公開すること、絵や物語を加工して公開すること、営利目的で使うことはできません。共有先のサービスの規約にも従ってください。</p>
+      </section>
+
+      <section id="s10">
+        <h2><span class="no">10</span>サービスの変更・終了</h2>
+        <p>当社は、遊びやすさの改善、不具合の修正、法令やストアの規定への対応のため、本サービスの内容を変えることがあります。お客様に大きな不利益がある変更は、前もってアプリ内またはこのページでお知らせします。</p>
+        <p>当社は、本サービスの全部または一部を終了することがあります。終了するときは、終了日の少なくとも60日前までに、アプリ内またはこのページでお知らせします。お知らせと同時に、有料サービスの販売を止めます。</p>
+
+        <p>終了日より後の期間について定期購入の代金が請求されないよう、ストアで手続きします。それでも請求された場合は、ストアの手続きを通じて返金します。</p>
+
+
+        <p>本サービスの終了後は、未使用のアイテム等は使えなくなります。法令により払い戻しが必要な場合は、法令に従って払い戻します。</p>
+
+
+        <p>「永久」などの表示で、定期購入の終了後も残るとご案内している特典も、本サービスを提供している間、お使いの端末に記録が残っている場合に限り利用できます。</p>
+
+      </section>
+
+      <section id="s11">
+        <h2><span class="no">11</span>免責と責任の制限</h2>
+        <p>当社は、本サービスが正しく動くよう努めますが、すべての端末や環境で動くこと、不具合や中断が一切ないことまでは約束できません。</p>
+        <p>当社の故意または重大な過失によってお客様に損害が生じたときは、当社はその損害を賠償します。</p>
+        <p>当社の軽い過失（重大な過失を除く過失）によってお客様に損害が生じたときは、当社は、通常生じる範囲の損害を、損害が生じた日までの12か月間にお客様が本アプリの有料サービスに支払った金額の合計と1万円のうち高いほうの額を上限として賠償します。この上限は、軽い過失の場合にだけ適用します。</p>
+        <p>お客様と他の方との間で本サービスに関して争いが生じたときは、当事者の間で解決してください。ただし、当社に責任がある場合は、この限りではありません。</p>
+        <p>本規約の一部が法令により無効とされた場合も、その他の部分は有効です。本規約は、消費者契約法その他の法令や、お住まいの国・地域の法令によりお客様に認められる権利を制限するものではありません。</p>
+      </section>
+
+      <section id="s12">
+        <h2><span class="no">12</span>規約の変更</h2>
+        <p>当社は、次のどちらかに当たるときに、本規約を変更することがあります。</p>
+        <ul class="plain">
+          <li>変更が、お客様の一般の利益に合うとき</li>
+          <li>変更が、本サービスの目的に反せず、変更の必要性、変更後の内容の相当性その他の事情に照らして合理的なとき</li>
+        </ul>
+        <p>変更するときは、変更後の内容と効力が生じる日を、その日より前にこのページでお知らせします。お客様に不利益がある変更は、効力が生じる日の少なくとも30日前までにお知らせし、アプリ内またはストアの説明でもお知らせします。</p>
+        <p class="history">版の履歴：2026年12月13日　版 1.0　制定</p>
+      </section>
+
+      <section id="s13">
+        <h2><span class="no">13</span>準拠法と管轄</h2>
+        <p>本規約は、日本の法律に従って解釈します。</p>
+        <p>本規約または本サービスに関する訴えは、新潟地方裁判所を第一審の専属的合意管轄裁判所とします。ただし、日本国外にお住まいの消費者の方は、法令により、お住まいの国・地域の裁判所に訴えを起こせる場合があります。</p>
+      </section>
+
+      <section id="s14">
+        <h2><span class="no">14</span>お問い合わせ</h2>
+        <p>本規約と本サービスについてのお問い合わせは、次のメールアドレスで受け付けます。返金の手続きは各ストアの窓口で受け付けています（5）。</p>
+        <div class="contact">
+          <span>8consulting株式会社　</span>
+          <code id="contact-mail">support@8consulting.co.jp</code>
+          <button type="button" id="copy-mail">コピー</button>
+          <span id="copy-state" aria-live="polite"></span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="doc">https://legal.8consulting.co.jp/blind-lovers/ja/terms/</footer>
+</div>
+
+<script>
+document.getElementById('copy-mail').addEventListener('click', function () {
+  var text = document.getElementById('contact-mail').textContent;
+  var state = document.getElementById('copy-state');
+  try {
+    navigator.clipboard.writeText(text).then(function () { state.textContent = 'コピーしました'; }, function () { select(); });
+  } catch (e) { select(); }
+  function select() {
+    var r = document.createRange(); r.selectNodeContents(document.getElementById('contact-mail'));
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    state.textContent = '選択しました。コピーしてお使いください';
+  }
+});
+</script>
+
+</body>
+</html>
