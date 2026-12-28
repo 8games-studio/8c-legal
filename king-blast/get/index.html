@@ -4,43 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KING BLAST</title>
-<meta name="referrer" content="no-referrer">
-<style>
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;background:#fff;color:#3a2413}
-h1{font-size:28px;margin:0 0 8px}
-a{display:block;width:256px;padding:15px 0;border-radius:27px;background:#4f9a22;color:#fff;font-size:19px;font-weight:700;text-align:center;text-decoration:none}
-a[hidden]{display:none}
-</style>
+<meta name="robots" content="noindex">
 </head>
 <body>
-<h1>KING BLAST</h1>
-<a id="ios" hidden>App Store</a>
-<a id="android" hidden>Google Play</a>
+<p><a href="ja/">KING BLAST</a></p>
 <script>
-// App Store の番号。決まるまで空。空の間は App Store のボタンを出さない。
-const IOS_ID = '';
-// App Store Connect の会社の番号（公開の後に分かる）。空なら印を付けない。
-const IOS_PROVIDER = '';
-const ANDROID_ID = 'jp.co.eightconsulting.kingblast';
-
-// 面の印（s050 など）。決めた形のほかは捨てる。
-const given = new URLSearchParams(location.search).get('c') || '';
-const content = /^s\d{3}$/.test(given) ? given : 'v000';
-
-const mark = 'utm_source=game&utm_medium=share&utm_campaign=k0&utm_content=' + content;
-const android = 'https://play.google.com/store/apps/details?id=' + ANDROID_ID + '&referrer=' + encodeURIComponent(mark);
-let ios = IOS_ID && 'https://apps.apple.com/app/id' + IOS_ID;
-if (ios && IOS_PROVIDER) ios += '?pt=' + IOS_PROVIDER + '&ct=game_k0_' + content + '&mt=8';
-
-const show = (id, url) => { if (url) { const a = document.getElementById(id); a.href = url; a.hidden = false; } };
-show('ios', ios);
-show('android', android);
-
-// iPad の Safari は Mac と名乗るので、触れる画面かどうかも見る。
-const ua = navigator.userAgent;
-const apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-if (/Android/.test(ua)) location.replace(android);
-else if (apple && ios) location.replace(ios);
+const l = navigator.language || 'ja';
+const zh = /^zh-(Hant|TW|HK|MO)/i.test(l) ? 'zh-Hant' : 'zh-Hans';
+const s = l.slice(0, 2).toLowerCase();
+location.replace((s === 'zh' ? zh : ['ja', 'ko', 'th', 'vi', 'pt', 'es'].includes(s) ? s : 'en') + '/');
 </script>
 </body>
 </html>
