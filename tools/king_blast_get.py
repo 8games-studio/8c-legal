@@ -26,6 +26,17 @@ WORDS = {
     'pt': ('KING BLAST: Three Kingdoms', 'Jogue grátis', 'Sem anúncios', 'Compras no app', 'Toque no botão abaixo<br>para baixar grátis'),
     'es': ('KING BLAST: Three Kingdoms', 'Juega gratis', 'Sin anuncios', 'Compras en la app', 'Toca el botón de abajo<br>para descargarlo gratis'),
 }
+# 広い画面はストアのボタンが2つ並ぶので、1つに限らない言い方にする（日本語のパソコンは LP へ移る）
+WIDE = {
+    'en': 'Download it free below',
+    'ko': '아래에서 무료로 다운로드할 수 있어요',
+    'zh-Hant': '可從下方免費下載',
+    'zh-Hans': '可从下方免费下载',
+    'th': 'ดาวน์โหลดฟรีได้ด้านล่าง',
+    'vi': 'Tải miễn phí bên dưới',
+    'pt': 'Baixe grátis abaixo',
+    'es': 'Descárgalo gratis aquí abajo',
+}
 MARKS = {
     'ja': ('Apple、Appleのロゴ、App Storeは、Apple Inc.の商標です。', 'Google PlayおよびGoogle Playロゴは、Google LLCの商標です。'),
     '': ('Apple, the Apple logo and App Store are trademarks of Apple Inc.', 'Google Play and the Google Play logo are trademarks of Google LLC.'),
@@ -55,7 +66,7 @@ PAGE = '''<!DOCTYPE html>
 <img class="hero" src="{root}a/hero.jpg" width="1170" height="1314" alt="KING BLAST">
 <div class="get">
 <p class="tags"><b><img src="{root}a/ic1.png" alt="">{free}</b><b><img src="{root}a/ic2.png" alt="">{noads}</b></p>
-<p class="say">{say}</p>
+<p class="say">{say}</p>{wide}
 <p class="stores"><a id="ios"{hide}><img class="apple" src="{root}a/{badge}" alt="App Store"></a><a id="android" href="{android}"><img class="google" src="{root}a/play_{lang}.png" alt="Google Play"></a></p>
 <p class="note">{paid}</p>
 <p class="mark"><span id="ios-mark"{hide}>{apple}</span> <span id="android-mark">{google}</span></p>
@@ -77,6 +88,7 @@ main{max-width:430px;margin:0 auto}
 .tags b{display:flex;align-items:center;gap:8px;height:34px;padding-right:18px;border:2px solid #0d2350;border-radius:17px;background:linear-gradient(#ffdc55,#ffc21c);font-size:17px;font-weight:900;white-space:nowrap}
 .tags img{width:30px;height:30px}
 .say{margin:6px 0 10px;font-size:17px;font-weight:900;line-height:1.45}
+.wide{display:none}
 .stores{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px}
 .stores a{display:block}
 .stores img{display:block}
@@ -84,6 +96,13 @@ main{max-width:430px;margin:0 auto}
 .google{height:73px;width:auto;margin:-8px 0}
 .note{margin-top:10px;font-size:14px;font-weight:700}
 .mark{margin-top:6px;font-size:10px;line-height:1.4;color:#444}
+@media (min-width:700px){
+body{display:flex;align-items:center;padding:24px 0;background:#8fb4d8 url(back.jpg) center/cover fixed}
+main{width:430px;overflow:hidden;border-radius:28px;background:#fff;box-shadow:0 10px 36px rgba(13,35,80,.28)}
+.hero{max-height:max(300px,calc(100vh - 270px))}
+.say:has(+.wide){display:none}
+.wide{display:block}
+}
 '''
 
 JS = '''// 開いた端末で行き先を替える。移れない時は、その端末のストアのボタンだけを残す。
@@ -135,7 +154,7 @@ def page(lang, stage):
     text = PAGE.format(
         lang=lang, title=e(title), about=e('・'.join([free, noads, paid.lstrip('※')]) if lang == 'ja' else ' / '.join([free, noads, paid])),
         url=SITE + path, image=f'{SITE}og/{lang}_{STAGES.get(stage, PLAIN)}.jpg', root='../../' if stage else '../',
-        free=e(free), noads=e(noads), paid=e(paid), say=say, badge=badge, android=e(android),
+        free=e(free), noads=e(noads), paid=e(paid), say=say, wide=f'<p class="say wide">{WIDE[lang]}</p>' if lang in WIDE else '', badge=badge, android=e(android),
         hide='' if ios else ' hidden', apple=e(apple), google=e(google), go=json.dumps(go))
     f = OUT / path / 'index.html'
     f.parent.mkdir(parents=True, exist_ok=True)

@@ -8,6 +8,7 @@ main{max-width:430px;margin:0 auto}
 .tags b{display:flex;align-items:center;gap:8px;height:34px;padding-right:18px;border:2px solid #0d2350;border-radius:17px;background:linear-gradient(#ffdc55,#ffc21c);font-size:17px;font-weight:900;white-space:nowrap}
 .tags img{width:30px;height:30px}
 .say{margin:6px 0 10px;font-size:17px;font-weight:900;line-height:1.45}
+.wide{display:none}
 .stores{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px}
 .stores a{display:block}
 .stores img{display:block}
@@ -15,3 +16,10 @@ main{max-width:430px;margin:0 auto}
 .google{height:73px;width:auto;margin:-8px 0}
 .note{margin-top:10px;font-size:14px;font-weight:700}
 .mark{margin-top:6px;font-size:10px;line-height:1.4;color:#444}
+@media (min-width:700px){
+body{display:flex;align-items:center;padding:24px 0;background:#8fb4d8 url(back.jpg) center/cover fixed}
+main{width:430px;overflow:hidden;border-radius:28px;background:#fff;box-shadow:0 10px 36px rgba(13,35,80,.28)}
+.hero{max-height:max(300px,calc(100vh - 270px))}
+.say:has(+.wide){display:none}
+.wide{display:block}
+}
