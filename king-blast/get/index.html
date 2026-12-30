@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KING BLAST</title>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p><a href="ja/">KING BLAST</a></p>
+<script>
+const l = navigator.language || 'ja';
+const zh = /^zh-(Hant|TW|HK|MO)/i.test(l) ? 'zh-Hant' : 'zh-Hans';
+const s = l.slice(0, 2).toLowerCase();
+location.replace((s === 'zh' ? zh : ['ja', 'ko', 'th', 'vi', 'pt', 'es'].includes(s) ? s : 'en') + '/');
+</script>
+</body>
+</html>

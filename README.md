@@ -18,3 +18,6 @@ python3 <8c-shared>/templates/legal/render.py \
 
 ## 公開前の確認
 8c-shared `templates/legal/README.md` の「公開前の確認」（国外移転の照合、UMP の「プライバシー設定」の入口、GA4 の保存期間、改定のお知らせの場所）。
+
+## KING BLAST のリンクのページ（king-blast/get/）
+この部分は 8c-shared の雛形ではなく、`python3 tools/king_blast_get.py <リンクの絵90枚のフォルダ>` で作る。App Store の番号・言葉・面と武将の対応は、そのファイルの上の方にある。
